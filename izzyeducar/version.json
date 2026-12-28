@@ -1,12 +1,12 @@
 {
-  "latestVersionCode": 5,
-  "latestVersionName": "1.3.0",
+  "latestVersionCode": 6,
+  "latestVersionName": "1.4.0",
   "playStoreUrl": "https://play.google.com/store/apps/details?id=com.izzyeducar.app",
-  "title": "Nova versão 1.3.0 do Izzy Educar! ✨",
+  "title": "Nova versão 1.4.0 do Izzy Educar! ✨",
   "highlights": [
-    "Álbum de Figurinhas: ganhe uma figurinha surpresa a cada atividade",
-    "Quebra-cabeça e Cantar Juntos: músicas educativas com karaokê",
-    "Colorir com 34 desenhos, especiais de Natal e galeria Minhas Artes",
-    "Área dos Pais com resumo semanal e limite de tempo de tela + melhorias para tablet"
+    "17 desenhos novos para colorir: leão, coruja, robô, submarino, Jonas e muito mais",
+    "Pincel que pinta sem sair da linha e borracha que não apaga o desenho",
+    "Seus desenhos ficam salvos para continuar depois",
+    "Jogo da Memória melhorado nas fases mais difíceis"
   ]
 }
